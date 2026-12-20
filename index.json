@@ -121,6 +121,27 @@
         ]
       },
       {
+        "name": "Comici Manga (App)",
+        "packageName": "com.github.manti.extension.en.comicimanga",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/manti-X/extensions@repo/apk/tachiyomi-en.comicimanga-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/manti-X/extensions@repo/icon/com.github.manti.extension.en.comicimanga.png",
+          "jarUrl": "https://raw.githubusercontent.com/manti-X/extensions/repo/jar/tachiyomi-en.comicimanga-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2253974592106230928",
+            "name": "Comici Manga (App)",
+            "language": "en",
+            "homeUrl": "https://manga.comici.jp"
+          }
+        ]
+      },
+      {
         "name": "Shikanoko Nokonoko Koshitantan",
         "packageName": "com.github.manti.extension.en.shikanoko",
         "resources": {
