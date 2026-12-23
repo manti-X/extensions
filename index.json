@@ -10,6 +10,42 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Kindle (App) (Library Only)",
+        "packageName": "com.github.manti.extension.all.kindle",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/manti-X/extensions@repo/apk/tachiyomi-all.kindle-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/manti-X/extensions@repo/icon/com.github.manti.extension.all.kindle.png",
+          "jarUrl": "https://raw.githubusercontent.com/manti-X/extensions/repo/jar/tachiyomi-all.kindle-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8607806051353514917",
+            "name": "Kindle (App) (Library Only)",
+            "language": "all",
+            "homeUrl": "https://www.amazon.com",
+            "mirrorUrls": [
+              "https://www.amazon.com",
+              "https://www.amazon.com.au",
+              "https://www.amazon.com.br",
+              "https://www.amazon.ca",
+              "https://www.amazon.fr",
+              "https://www.amazon.de",
+              "https://www.amazon.in",
+              "https://www.amazon.it",
+              "https://www.amazon.co.jp",
+              "https://www.amazon.com.mx",
+              "https://www.amazon.nl",
+              "https://www.amazon.es",
+              "https://www.amazon.co.uk"
+            ]
+          }
+        ]
+      },
+      {
         "name": "Rakuten Kobo (Library Only)",
         "packageName": "com.github.manti.extension.all.kobo",
         "resources": {
